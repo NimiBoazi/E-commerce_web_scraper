@@ -41,7 +41,7 @@ A comprehensive full-stack web application that scrapes product information from
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/NimiBoazi/E-commerce_web_scraper
 cd AS3_EX1
 ```
 
